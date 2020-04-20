@@ -13,6 +13,8 @@
 
 [Returns a list of DTO](https://github.com/gasparbarancelli/spring-native-query/wiki/Returns-only-one-field-with-Optional)
 
+[SQL query by annotation](https://github.com/gasparbarancelli/spring-native-query/wiki/SQL-query-by-annotation)
+
 
 ***
 
