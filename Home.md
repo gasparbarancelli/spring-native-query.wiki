@@ -23,6 +23,8 @@
 
 [Filter by Map](https://github.com/gasparbarancelli/spring-native-query/wiki/Filter-by-Map)
 
+[Filter by DTO](https://github.com/gasparbarancelli/spring-native-query/wiki/Filter-by-DTO)
+
 ***
 
 
