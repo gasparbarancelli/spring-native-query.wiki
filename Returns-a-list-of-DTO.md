@@ -1,3 +1,30 @@
+Create a DTO
+
+```
+public class UserTO {
+
+  private Number id;
+  private String name;
+
+  public Number getId() {
+    return id;
+  }
+
+  public void setId(Number id) {
+    this.id = id;
+  }
+
+  public String getName() {
+    return name;
+  }
+
+  public void setName(String name) {
+    this.name = name;
+  }
+  
+}
+```
+
 Create an interface that extends NativeQuery and a method called findUsers that makes a List of the DTO created above.
 
 ```
