@@ -19,6 +19,8 @@
 
 [Sort](https://github.com/gasparbarancelli/spring-native-query/wiki/Sort)
 
+[Pagination](https://github.com/gasparbarancelli/spring-native-query/wiki/Pagination)
+
 
 ***
 
