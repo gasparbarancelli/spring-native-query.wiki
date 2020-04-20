@@ -40,6 +40,11 @@ public interface UserNativeQuery extends NativeQuery {
   
 }
 ```
+Create a folder called nativeQuery inside the resource folder and in that folder create a file called findActiveUsers.sql, this file must have the same name as the method created in the interface above.
+
+```
+SELECT cod as "id", full_name as "name" FROM USER WHERE ACTIVE = true
+```
 
 Example of a controller receiving the `page` and `size` used to page the records by parameter.
 
