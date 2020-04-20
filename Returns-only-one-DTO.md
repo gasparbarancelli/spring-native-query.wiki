@@ -46,6 +46,8 @@ Create a folder called nativeQuery inside the resource folder and in that folder
 SELECT cod as "id", full_name as "name" FROM USER WHERE cod = :cod
 ```
 
+Below is an example of a rest controller receiving the user id by parameter and returning the Optional of UserTO.
+
 ```
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
