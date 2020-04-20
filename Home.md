@@ -15,9 +15,9 @@
 
 [SQL query by annotation](https://github.com/gasparbarancelli/spring-native-query/wiki/SQL-query-by-annotation)
 
-[Pageable](https://github.com/gasparbarancelli/spring-native-query/wiki/Pagination)
+[Pageable](https://github.com/gasparbarancelli/spring-native-query/wiki/Pageable)
 
-[Sort](https://github.com/gasparbarancelli/spring-native-query/wiki/Ordering)
+[Sort](https://github.com/gasparbarancelli/spring-native-query/wiki/Sort)
 
 
 ***
