@@ -9,6 +9,8 @@
 
 [Returns only one field with Optional](https://github.com/gasparbarancelli/spring-native-query/wiki/Returns-only-one-field-with-Optional)
 
+[Returns only one DTO](https://github.com/gasparbarancelli/spring-native-query/wiki/Returns-only-one-DTO)
+
 
 ***
 
