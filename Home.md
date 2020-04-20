@@ -7,6 +7,8 @@
 
 [Returns only one field](https://github.com/gasparbarancelli/spring-native-query/wiki/Returns-only-one-field)
 
+[Returns only one field with Optional](https://github.com/gasparbarancelli/spring-native-query/wiki/Returns-only-one-field-with-Optional)
+
 
 ***
 
