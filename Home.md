@@ -21,6 +21,7 @@
 
 [Pagination](https://github.com/gasparbarancelli/spring-native-query/wiki/Pagination)
 
+[Filter by Map](https://github.com/gasparbarancelli/spring-native-query/wiki/Filter-by-Map)
 
 ***
 
