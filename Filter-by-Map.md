@@ -29,10 +29,11 @@ In this intercace we just pass our Map as a parameter.
 
 ```
 import io.github.gasparbarancelli.NativeQuery;
+import org.springframework.stereotype.Repository;
 
 import java.util.List;
 
-
+@Repository
 public interface UserNativeQuery extends NativeQuery {
 
   List<UserTO> findWithMap(Map<String, Object> params);
@@ -45,9 +46,9 @@ Create a folder called nativeQuery inside the resource folder and in that folder
 ```
 SELECT cod as "id", full_name as "name" FROM USER
 WHERE 1=1
-/* for item in params */
-AND {{item}} = :{{item}}
-/* endfor */
+-- <#list params?keys as key>
+AND  ${key}= :${key}
+-- </#list>
 ```
 
 Observe an implementation of the `findWithMap` method, where we add the name of the column we want to filter which is its value.
