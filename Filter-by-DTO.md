@@ -46,10 +46,11 @@ We added our DTO as a method parameter and through the annotation `NativeQueryPa
 ```
 import io.github.gasparbarancelli.NativeQuery;
 import io.github.gasparbarancelli.NativeQueryParam;
+import org.springframework.stereotype.Repository;
 
 import java.util.List;
 
-
+@Repository
 public interface UserNativeQuery extends NativeQuery {
   
   // Add fields children of parameter
@@ -64,12 +65,12 @@ Note that we are validating the parameters informed and adding in our queries on
 ```
 SELECT cod as "id", full_name as "name" FROM USER
 WHERE 1=1
-/* if (filterId != null) */
+-- <#if filterId??>
 AND cod = :filterId
-/* endif  */
-/* if (filterName != null) */
+-- </#if>
+-- <#if filterName??>
 AND full_name like :filterName
-/* endif  */
+-- </#if>
 ```
 
 The controller receives as a parameter a DTO that will be used in our filters.
