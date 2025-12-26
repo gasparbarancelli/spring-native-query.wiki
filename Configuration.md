@@ -4,7 +4,7 @@ In your project add the dependency of the library, let's take an example using m
 <dependency>
     <groupId>io.github.gasparbarancelli</groupId>
     <artifactId>spring-native-query</artifactId>
-    <version>1.0.23</version>
+    <version>4.0.0</version>
 </dependency>
 ```    
 
@@ -14,15 +14,12 @@ If you use properties file
 
 ``` properties
 native-query.package-scan=io.github.gasparbarancelli.demospringnativequery
-native-query.file.sufix=sql
 ```
 If you use yml file
 
 ``` yml
 native-query:
   package-scan: io.github.gasparbarancelli.demospringnativequery
-  file:
-    sufix: sql
 ```
 
 We can also define programatically implementing the interface NativeQueryConfig.
@@ -35,11 +32,6 @@ public class NativeQueryDefaultConfig implements NativeQueryConfig {
     @Override
     public String getPackageScan() {
         return "io.github.gasparbarancelli.demospringnativequery";
-    }
-
-    @Override
-    public String getFileSufix() {
-        return "sql";
     }
 
 }
